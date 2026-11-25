@@ -1,0 +1,31 @@
+# Forgejo CI (moved from .github/workflows/tests.yml, 2026-11-25): on the Beelink's runner, for every branch
+# pushed to Forgejo, so a branch is checked before it is merged or published. The job image
+# (node:22-bookworm) has Node 22 and python3, which tests/sw.test.mjs and tests/clipbench.test.mjs call.
+name: tests
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch: {}
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    runs-on: docker
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # The pure js/lib modules, i18n coverage and the script wiring. The
+      # files are named explicitly (the shell expands the glob), so an older
+      # Node, which does not resolve a folder argument the way 22 does, runs
+      # the same set. The Playwright smoke run (tests/smoke/run.sh) is local only.
+      - name: node --test
+        run: node --test --test-concurrency=1 tests/*.test.mjs
