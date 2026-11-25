@@ -154,6 +154,26 @@ The toast names the origin the files actually came from. The receiver is wired i
 
 **Related tools:** [Vitae](https://vitae.carino.systems/) · [Quote](https://quote.carino.systems/)
 
+## Dependencies per platform
+
+**Use:** any current browser, nothing to install. A local copy is served over HTTP, not opened from
+`file://`: `python3 -m http.server`, then <http://localhost:8000>.
+
+| | Develop and test |
+|---|---|
+| **Linux** | Node 20+ (CI uses 22), Python 3; for `tests/smoke/run.sh`, Playwright 1.61.1 and its Chromium (`cd tests/smoke && npm install && npx playwright install chromium`); ffmpeg with libx264 only for `tools/clip_fixtures.py` (Fedora's `ffmpeg-free` has no x264: RPM Fusion's `ffmpeg` does) |
+| **macOS** | Node 20+ and Python 3 for the node suite and `tools/build_sw.py`; the smoke run reads `free -m`, so it skips here |
+| **Windows** | not set up for it: the test command relies on the shell expanding `tests/*.test.mjs`, and the smoke run is bash |
+
+```
+# Fedora (on an Atomic desktop, inside a toolbox)
+sudo dnf install nodejs nodejs-npm python3
+# Debian 13 (Ubuntu 24.04's Node is 18: take Node 20+ from nodejs.org)
+sudo apt install nodejs npm python3 ffmpeg
+```
+
+On a Mac, with Homebrew only: `brew install node python` (and `ffmpeg` for the clip fixtures).
+
 ## Tests
 
 ```sh
