@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        'JavaScript licence information': 'Información de licencias de JavaScript',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "Funciona sin conexión después de tu primera visita.",
         "Keyboard": "Teclado",
@@ -721,6 +722,7 @@ const I18N = {
         "OCR progress": "Progreso del OCR",
     },
     'pt-BR': {
+        'JavaScript licence information': 'Informações de licença do JavaScript',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "Funciona offline depois da primeira visita.",
         "Keyboard": "Teclado",
@@ -1427,6 +1429,7 @@ const I18N = {
         "OCR progress": "Progresso do OCR",
     },
     ja: {
+        'JavaScript licence information': 'JavaScriptのライセンス情報',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "初回の訪問後はオフラインでも使えます。",
         "Keyboard": "キーボード",
@@ -2133,6 +2136,7 @@ const I18N = {
         "OCR progress": "OCR の進行状況",
     },
     ru: {
+        'JavaScript licence information': 'Сведения о лицензиях JavaScript',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "После первого посещения работает без сети.",
         "Keyboard": "Клавиатура",
