@@ -6,6 +6,7 @@
 
 const I18N = {
     es: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que ejecuta esta página es software libre, listado con su licencia y su código fuente para GNU LibreJS.',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "Funciona sin conexión después de tu primera visita.",
         "Keyboard": "Teclado",
@@ -721,6 +722,7 @@ const I18N = {
         "OCR progress": "Progreso del OCR",
     },
     'pt-BR': {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: cada script que esta página executa é software livre, listado com sua licença e seu código-fonte para o GNU LibreJS.',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "Funciona offline depois da primeira visita.",
         "Keyboard": "Teclado",
@@ -1427,6 +1429,7 @@ const I18N = {
         "OCR progress": "Progresso do OCR",
     },
     ja: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript：このページが実行するスクリプトはすべて自由ソフトウェアです。GNU LibreJS 向けに、それぞれのライセンスとソースを掲載しています。',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "初回の訪問後はオフラインでも使えます。",
         "Keyboard": "キーボード",
@@ -2133,6 +2136,7 @@ const I18N = {
         "OCR progress": "OCR の進行状況",
     },
     ru: {
+        'JavaScript: every script this page runs is free software, listed with its licence and source for GNU LibreJS.': 'JavaScript: все скрипты этой страницы — свободные программы; их лицензии и исходный код перечислены для GNU LibreJS.',
         // P9 About popup: offline line and keyboard legend
         "Works offline after your first visit.": "После первого посещения работает без сети.",
         "Keyboard": "Клавиатура",
