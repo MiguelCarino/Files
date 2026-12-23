@@ -3,7 +3,6 @@
    lands the dropzone moves to the top of the rail, beside the result. */
 .auto-stage:not(.loaded) > .ws-rail { display: none; }
 .auto-stage.loaded #auto-hero { display: none; }
-.short-hero .sh-lede .privacy-line { margin-top: 10px; }
 .auto-drop { padding: 38px 20px; flex-shrink: 0; transition: padding 0.15s; }
 /* Once a file is loaded the dropzone stops competing with the result for
    space — it still takes a drop or another paste. */
