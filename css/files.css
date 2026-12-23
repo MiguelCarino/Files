@@ -193,11 +193,6 @@ input[type="color"] { width: 40px; height: 30px; padding: 2px; border: 1px solid
   #tool-signature .ws.ws-stack > .ws-pane { order: -1; }
   #tool-signature #sig-drop { display: none; }
 }
-@media (max-width: 640px) {
-  /* Stacked on a phone the rail's privacy footer lands mid-page between the
-     controls and the result; the hero and the About popup still say it. */
-  .ws.ws-stack .ws-rail-foot { display: none; }
-}
 
 /* Above the phone width the pane-bar is one row: when "Same file:" and a
    long language do not fit, the chips scroll sideways (as on a phone) and
